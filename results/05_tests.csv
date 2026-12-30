@@ -1,0 +1,11 @@
+corrected,test,effect,p
+False,anatomy: ARI > 0,0.025299,0.004700
+False,ARI own > ARI with other persons,0.003940,0.236200
+False,ARI own > ARI with separate blocks,-0.020131,0.970000
+False,specificity: rho own > rho others,0.000011,0.500500
+False,load: Friedman Q,3.000000,0.234300
+True,anatomy: ARI > 0,0.020283,0.002400
+True,ARI own > ARI with other persons,0.004018,0.241700
+True,ARI own > ARI with separate blocks,-0.013285,0.956700
+True,specificity: rho own > rho others,0.000974,0.400300
+True,load: Friedman Q,1.000000,0.632800

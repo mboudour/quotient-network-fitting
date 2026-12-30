@@ -1,0 +1,62 @@
+{
+ "coworking": {
+  "quotient": [
+   [
+    6.641,
+    -2.058,
+    -3.543
+   ],
+   [
+    -2.058,
+    5.848,
+    -3.543
+   ],
+   [
+    -3.543,
+    -3.543,
+    6.023
+   ]
+  ],
+  "sizes": [
+   19,
+   23,
+   29
+  ],
+  "names": [
+   "Hartford",
+   "Boston, corporate",
+   "Boston, litigation"
+  ],
+  "assortativity": 0.462
+ },
+ "advice": {
+  "quotient": [
+   [
+    6.806,
+    -1.6,
+    -3.761
+   ],
+   [
+    -1.6,
+    4.714,
+    -3.296
+   ],
+   [
+    -3.761,
+    -3.296,
+    6.107
+   ]
+  ],
+  "sizes": [
+   17,
+   26,
+   28
+  ],
+  "names": [
+   "Hartford",
+   "Boston, corporate",
+   "Boston, litigation"
+  ],
+  "assortativity": 0.445
+ }
+}
